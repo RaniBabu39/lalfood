@@ -1,0 +1,627 @@
+/* Reset margin and padding for the whole page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Specifically remove body margin */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('./assets/body-bg.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  padding-top: 20px;
+}
+
+/* Hero Area Styles */
+.hero_area {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero_area img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  width: 90%;
+  max-width: 900px;
+}
+
+/* Typography Styles */
+.hero-title {
+  display: block;
+  font-family: 'Bodoni Moda SC', serif;
+  font-weight: 100;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  display: block;
+  font-family: 'Bodoni Moda SC', serif;
+  font-weight: 100;
+  white-space: nowrap;
+  margin-bottom: 1.5rem;
+}
+
+.hero-description {
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* Button Styles */
+.hero-btn {
+  font-weight: bold;
+  border-radius: 50px;
+  padding: 12px 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header Styles */
+.header_section {
+  position: relative;
+  z-index: 10;
+}
+
+/* Additional CSS for image grid and slider */
+.image-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -160px;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.image-grid .slide {
+  width: 23%;
+  max-width: 23%;
+}
+
+.image-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 991px) {
+  .image-grid {
+    display: none;
+  }
+}
+
+@media (min-width: 992px) {
+  .your-slider {
+    display: none;
+  }
+}
+
+/* Body Section Styles */
+.text-content {
+  position: relative;
+  z-index: 3;
+}
+
+/* Recipe Section Styles */
+.main {
+  font-family: 'Bodoni Moda SC', serif;
+  font-size: 30px;
+  font-weight: 100;
+}
+
+.lead {
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.recipe-card {
+  background-color: rgb(231, 226, 226);
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 12px 15px rgba(5,3,9,5,10);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.image-container {
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.recipe-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  position: relative;
+  top: 40px;
+}
+
+.recipe-card:hover .recipe-image {
+  transform: scale(1.05);
+}
+
+/* Arrow Styles */
+.arrow-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.home-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #000080;
+  color: white;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.home-link:hover {
+  background-color: #000050;
+  transform: translateY(-3px);
+  color: white;
+  text-decoration: none;
+}
+
+/* App Section Styles */
+#sec1 {
+  position: relative;
+  margin-top: -500px;
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+  overflow: hidden;
+}
+
+#blu20 {
+  width: 100%;
+  height: auto;
+  position: relative;
+  bottom: -550px;
+  z-index: -1;
+}
+
+#blu10 {
+  width: 50%;
+  max-width: 300px;
+  height: auto;
+  position: absolute;
+  top: 1000px;
+  left: 1200px;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+#sec1 h1, #sec1 p, #sec1 button {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1rem;
+}
+
+/* About Section Styles */
+#sec10 {
+  position: relative;
+  margin-top: -280px;
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+}
+
+#imgg1 {
+  width: 50%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+#sec10 p {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Card Styles */
+.mushroom-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mushroom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.mushroom-card img {
+  height: 400px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.mushroom-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.card-text {
+  color: #6c757d;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Footer Styles */
+#footer {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  display: block;
+  line-height: 0;
+}
+
+#footer image {
+  display: block;
+  width: 50%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  vertical-align: bottom;
+}
+#footertext {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    top: -50px;}
+
+
+#footer p {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  top: -50px;
+  text-align: center;
+  line-height: normal;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+  .hero_area {
+    min-height: 100vh;
+  }
+  
+  .hero-title {
+    font-size: 1.75rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.75rem;
+    white-space: normal;
+  }
+  
+  .hero-description {
+    font-size: 0.9rem;
+  }
+  
+  .hero-btn {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .main {
+    font-size: 24px;
+  }
+  
+  .lead {
+    font-size: 16px;
+  }
+  
+  .image-container {
+    height: 250px;
+  }
+  
+  .recipe-image {
+    top: 20px;
+  }
+  
+  #sec1 {
+    margin-top: -300px;
+  }
+  
+  #blu10 {
+    width: 70%;
+    max-width: 200px;
+  }
+  
+  #sec10 {
+    margin-top: -150px;
+  }
+  
+  #imgg1 {
+    width: 70%;
+    max-width: 200px;
+  }
+  
+  .mushroom-card img {
+    height: 250px;
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .hero_area {
+    min-height: 110vh;
+  }
+  
+  .hero-title {
+    font-size: 2.25rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 2.25rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+  
+  .hero-btn {
+    width: 40%;
+    padding: 12px 25px;
+  }
+  
+  .main {
+    font-size: 28px;
+  }
+  
+  .lead {
+    font-size: 17px;
+  }
+  
+  .image-container {
+    height: 320px;
+  }
+  
+  .recipe-image {
+    top: 30px;
+  }
+  
+  #sec1 {
+    margin-top: -400px;
+  }
+  
+  #blu10 {
+    width: 60%;
+    max-width: 250px;
+  }
+  
+  #sec10 {
+    margin-top: -200px;
+  }
+  
+  #imgg1 {
+    width: 60%;
+    max-width: 250px;
+  }
+  
+  .mushroom-card img {
+    height: 320px;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero_area {
+    min-height: 120vh;
+  }
+  
+  .hero-title {
+    font-size: 3.125rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 3.125rem;
+    white-space: nowrap;
+  }
+  
+  .hero-description {
+    font-size: 1.1rem;
+  }
+  
+  .hero-btn {
+    width: 25%;
+    padding: 15px 30px;
+  }
+  
+  .main {
+    font-size: 30px;
+  }
+  
+  .lead {
+    font-size: 18px;
+  }
+  
+  .image-container {
+    height: 400px;
+  }
+  
+  .recipe-image {
+    top: 40px;
+  }
+  
+  #sec1 {
+    margin-top: -500px;
+  }
+  
+  #blu10 {
+    width: 50%;
+    max-width: 300px;
+  }
+  
+  #sec10 {
+    margin-top: -280px;
+  }
+  
+  #imgg1 {
+    width: 50%;
+    max-width: 300px;
+  }
+  
+  .mushroom-card img {
+    height: 400px;
+  }
+}
+
+
+/* Remove padding-top from body */
+body {
+  margin: 0;
+  padding: 0; /* Remove the 20px padding-top */
+  background-image: url('./assets/body-bg.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Fix footer spacing */
+#footer {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  display: block;
+
+  /* Remove any potential space below */
+  overflow: hidden; /* Hide any overflow */
+}
+
+#footer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  
+  /* Ensure image touches bottom */
+   /* Small negative margin to remove gap */
+}
+
+
+/* Fix hero area spacing */
+.hero_area {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  width: 100%;
+  /* Small negative margin to remove top gap */
+}
+
+/* Ensure html has no margin */
+html {
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+
+
+
+
+.footer-content {
+    position: absolute;
+    top: 95%;  /* Changed from 50% to 100% to move content down */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: azure;
+    width: 100%;
+    padding: 20px 15px;  /* Added vertical padding */
+    box-sizing: border-box;  /* Ensures padding doesn't affect overall size */
+}
+
+
+
+
+.footer-content {
+    position: absolute;
+    top: 90%;  /* Adjusted from 95% to 90% for better positioning */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: azure;
+    width: 100%;
+    padding: 20px 15px;
+    box-sizing: border-box;
+}
+
+/* Add hover effect for footer paragraphs */
+.footer-content p:hover {
+    color: yellow;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+
